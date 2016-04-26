@@ -2,9 +2,9 @@
 
 Closes issue #29
 
-daily_xml_to_db v1
-updating xml import
-remove issue_no from pages create call
+* daily_xml_to_db v1
+* updating xml import
+* remove issue_no from pages create call
 
 Gets xml files from directory tmp/xml_data; so create this directory if it is not there, then place *.xml files there before running the rake task.
 
