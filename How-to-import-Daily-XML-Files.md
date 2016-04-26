@@ -11,3 +11,6 @@ Gets xml files from directory tmp/xml_data; so create this directory if it is no
 To use: _bundle exec rake data:daily_xml_to_db --trace_
 
 Lots of output for now; to reduce to one line of output per file alter lib/task/data/daily_xml_to_db.rake L7, change "testing" to something else, like "not_testing".
+
+The rake task itself is in lib/task/data/daily_xml_to_db.rake, it calls the class DailyXmlToDb.new("testing").
+The class DailyXmlToDb is defined in service/daily_xml_to_db.rb.
