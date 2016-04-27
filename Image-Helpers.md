@@ -10,8 +10,8 @@ At this point not all IIIF functionality is supported (specifically, the fun opt
 
 Image size can be adjusted with the `size:` parameter --- per IIIF specification:
 
-- `500,` - width of 500px
-- `,500` - height of 500px
-- `!500,500` - best fit in a 500x500px box
+- `size: '500,'` - width of 500px
+- `size: ',500'` - height of 500px
+- `size: '!500,500'` - best fit in a 500x500px box
 
-`hathitrust_thumbnail(page)` by default will generate an `<img/>` tag with a URL requesting an image with a height of 250px (`size:,250`).
+`hathitrust_thumbnail(page)` by default will generate an `<img/>` tag with a URL requesting an image with a height of 250px (`size:',250'`).
