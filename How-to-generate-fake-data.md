@@ -17,8 +17,10 @@ Then:
 ```
 $ rm ./db/development.sqlite3
 $ bundle exec rake db:migrate
-$ rm -rf ./tmp/fake_data; mkdir tmp/fake_data
+$ rm -rf ./tmp/fake_data
+$ mkdir tmp/fake_data
 $ bundle exec rake 'fishrappr:populate_fake_data[./tmp/dates.txt]'
-$ bundle exec rake fishrappr:index_pages
+$ bundle exec rake fishrappr:reindex_issues
 ```
 
+(Indexing is driven by the **Issue** now: issues are themselves not yet persisted in Solr, but this allows the Page to be indexed with their next/previous context.)
