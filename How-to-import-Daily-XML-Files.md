@@ -1,3 +1,7 @@
+# Installing Issue Data
+
+Issue data should be installed in `tmp/sdr1/obj/mdp`, e.g. the OCR for barcode `mdp.39015071754159` should be installed in `tmp/sdr1/obj/mdp/39015071754159`.
+
 # Rake Task to import daily xml via active record
 
 Closes issue #29
