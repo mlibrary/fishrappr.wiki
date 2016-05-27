@@ -16,7 +16,7 @@ To use: _bundle exec rake data:daily_xml_to_db --trace_
 
 NOTE: The txt files should be stored in tmp/txt_files folder
 
-Lots of output for now; to reduce to one line of output per file alter lib/task/data/daily_xml_to_db.rake L7, change "testing" to something else, like "not_testing".
+Less output for now; to increase output per file alter lib/task/data/daily_xml_to_db.rake L7, change "NOtesting" to  "testing".
 
-The rake task itself is in lib/task/data/daily_xml_to_db.rake, it calls the class DailyXmlToDb.new("testing").
-The class DailyXmlToDb is defined in service/daily_xml_to_db.rb.
+The rake task itself is in lib/task/data/daily_xml_to_db.rake, it calls the class DailyXmlToDb_v2.new("the-michigan-daily", "NOtesting") .
+The class DailyXmlToDb_v2 is defined in service/daily_xml_to_db_v2.rb.
