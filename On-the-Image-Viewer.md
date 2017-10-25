@@ -31,4 +31,5 @@ Based on user interviews, we decided **prioritize having *readable* images** whe
 
 The viewer has toolbars ([top](https://github.com/mlibrary/fishrappr/blob/master/app/views/catalog/_image_viewer_toolbar_top.erb) / [bottom](https://github.com/mlibrary/fishrappr/blob/master/app/views/catalog/_image_viewer_toolbar_bottom.html.erb)) with visible labels. Much twisty CSS and javascript keeps the toolbars in view as long as appropriate.
 
+Some hoops are jumped through with the page/download options. Twisty CSS/javascript keeps the sidebar in view as the user scrolls the image (to keep the download options available). The sidebar slides under the image viewer at certain breakpoints.
 
